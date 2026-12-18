@@ -4,7 +4,7 @@
   "description": "11Hopem Personal Finance Advisor, Debt Payoff Engine & Investment Strategy Studio",
   "type": "module",
   "main": "src/engines/financeAdvisorEngine.js",
-  "author": "11Hopem <umutocgdr@gmail.com>",
+  "author": "11Hopem",
   "license": "11Hopem-Proprietary",
   "scripts": {
     "test": "node --test tests/*.test.js",
