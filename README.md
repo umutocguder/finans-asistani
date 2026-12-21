@@ -26,7 +26,6 @@ Platform, Türkiye'nin yüksek enflasyon ve yüksek faiz ortamındaki finansal d
 - **Canlı Web Platformu:** [https://finans.11hopem.com](https://finans.11hopem.com)
 - **Özel GitHub Deposu:** [https://github.com/umutocguder/finans-asistani](https://github.com/umutocguder/finans-asistani)
 - **Marka & Telif Sahibi:** [11Hopem](https://11hopem.com)
-- **Geliştirici İletişim:** `umutocgdr@gmail.com`
 - **Antigravity Proje Kimliği:** `7de8582d-e3a4-481b-81aa-13ced53a98f1`
 
 ---
