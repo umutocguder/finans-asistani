@@ -1,5 +1,5 @@
 <!-- Created by 11Hopem -->
-# 11Hopem Finansör
+# 11Payoffs
 
 Gelir, gider ve borçları bir araya toplayıp borcun en az faizle nasıl kapanacağını hesaplar.
 
