@@ -142,3 +142,5 @@ Bu proje **[11Hopem](https://11hopem.com)** tarafından geliştirilmiştir.
 
 > **Telif Hakkı © 2026 11Hopem. Tüm hakları saklıdır.**  
 > Resmi Web Sitesi: [https://11hopem.com](https://11hopem.com)
+
+<a href="https://11hopem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/11hopem-on-dark.svg"><img src="assets/11hopem-on-light.svg" alt="Created by 11Hopem" width="194"></picture></a>
