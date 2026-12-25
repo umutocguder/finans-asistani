@@ -28,4 +28,6 @@ npm run backup
 - Hesaplama aracıdır, yatırım danışmanlığı değildir.
 
 ---
-Created by [11Hopem](https://11hopem.com) · Copyright (c) 2026 11Hopem. Tüm hakları saklıdır.
+<a href="https://11hopem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/11hopem-on-dark.svg"><img src="assets/11hopem-on-light.svg" alt="Created by 11Hopem" width="194"></picture></a>
+
+Copyright (c) 2026 11Hopem. Tüm hakları saklıdır.
