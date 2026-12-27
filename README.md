@@ -4,7 +4,7 @@
 Gelir, gider ve borçları bir araya toplayıp borcun en az faizle nasıl kapanacağını hesaplar.
 
 - **Canlı:** https://finans.11hopem.com
-- **Teknoloji:** HTML, sade JavaScript, Supabase.
+- **Teknoloji:** HTML, sade JavaScript.
 
 ## Ne yapar
 
@@ -24,7 +24,7 @@ npm run backup
 
 ## Notlar
 
-- Finansal kayıtlar Supabase'de satır düzeyi güvenlikle durur; tarayıcıya yazılmaz. Tutar, isim ve gelir kullanım kaydına gitmez.
+- Sayfa örnek veriyle açılır. Girilenler yalnız açık sekmede durur; sunucuya gitmez, tarayıcıya yazılmaz, sayfa yenilenince silinir. Saklamak için "Dışa Aktar" dosya indirir.
 - Hesaplama aracıdır, yatırım danışmanlığı değildir.
 
 ---
