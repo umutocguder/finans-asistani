@@ -43,3 +43,9 @@ test('the payoff strategies stay usable after the last debt is removed', () => {
   assert.deepEqual(DebtEngine.calculateAvalanche([]).priorityOrder, []);
   assert.deepEqual(DebtEngine.calculateSnowball([]).priorityOrder, []);
 });
+
+test('removed database files redirect home even while an old copy is cached', () => {
+  const rules = readFileSync(new URL('../_redirects', import.meta.url), 'utf8').split('\n');
+  assert.ok(rules.includes('/supabase/* / 301'));
+  assert.ok(rules.includes('/src/services/supabaseService.js / 301'));
+});

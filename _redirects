@@ -5,3 +5,5 @@
 /tests/* / 301
 /.github/* / 301
 /scripts/* / 301
+/supabase/* / 301
+/src/services/supabaseService.js / 301
