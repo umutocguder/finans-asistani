@@ -17,7 +17,7 @@ export class DebtEngine {
    */
   static calculateAvalanche(debts, extraMonthlyBudget = 0) {
     if (!debts || debts.length === 0) {
-      return { totalMonths: 0, totalInterestPaid: 0, strategy: 'Avalanche', schedules: [] };
+      return { totalMonths: 0, totalInterestPaid: 0, strategy: 'Avalanche', schedules: [], priorityOrder: [] };
     }
 
     // Clone debts to avoid mutation
@@ -77,7 +77,7 @@ export class DebtEngine {
    */
   static calculateSnowball(debts, extraMonthlyBudget = 0) {
     if (!debts || debts.length === 0) {
-      return { totalMonths: 0, totalInterestPaid: 0, strategy: 'Snowball', schedules: [] };
+      return { totalMonths: 0, totalInterestPaid: 0, strategy: 'Snowball', schedules: [], priorityOrder: [] };
     }
 
     const activeDebts = debts.map(d => ({
