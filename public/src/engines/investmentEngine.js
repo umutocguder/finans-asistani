@@ -69,8 +69,8 @@ export class InvestmentEngine {
         strategyName: 'Borç Temizleme & Likidite Kalkanı',
         allocations: [
           { asset: 'Yüksek Faizli Borç Kapatma', percent: 70, color: '#EF4444', description: 'Garantili yüksek getiri' },
-          { asset: 'Para Piyasası Fonu / Likit Altın', percent: 20, color: '#10B981', description: 'Acil durum nakit tamponu' },
-          { asset: 'Hisse & Değer Fonları (DCA)', percent: 10, color: '#38BDF8', description: 'Kademeli piyasa alışkanlığı' }
+          { asset: 'Para Piyasası Fonu / Likit Altın', percent: 20, color: '#b7b1cf', description: 'Acil durum nakit tamponu' },
+          { asset: 'Hisse & Değer Fonları (DCA)', percent: 10, color: '#bab5d2', description: 'Kademeli piyasa alışkanlığı' }
         ]
       };
     }
@@ -79,9 +79,9 @@ export class InvestmentEngine {
       return {
         strategyName: 'Enflasyona Karşı Koruma & Sermaye Güvencesi',
         allocations: [
-          { asset: 'Fiziki / Fon Altın & Kıymetli Maden', percent: 45, color: '#F59E0B', description: 'Enflasyon ve kur kalkanı' },
-          { asset: 'Para Piyasası & Kısa Vadeli Tahvil Fonları', percent: 35, color: '#10B981', description: 'Düzenli risksiz getiri' },
-          { asset: 'BIST 30 / Temettü & Eurobond Fonları', percent: 20, color: '#38BDF8', description: 'Uzun vadeli reel büyüme' }
+          { asset: 'Fiziki / Fon Altın & Kıymetli Maden', percent: 45, color: '#bbb6d2', description: 'Enflasyon ve kur kalkanı' },
+          { asset: 'Para Piyasası & Kısa Vadeli Tahvil Fonları', percent: 35, color: '#b7b1cf', description: 'Düzenli risksiz getiri' },
+          { asset: 'BIST 30 / Temettü & Eurobond Fonları', percent: 20, color: '#bab5d2', description: 'Uzun vadeli reel büyüme' }
         ]
       };
     }
@@ -90,10 +90,10 @@ export class InvestmentEngine {
       return {
         strategyName: 'Agresif Büyüme & Teknoloji Bileşik Getirisi',
         allocations: [
-          { asset: 'BIST & Yabancı Teknoloji Fonları (NASDAQ/AI)', percent: 45, color: '#8B5CF6', description: 'Yüksek büyüme potansiyeli' },
-          { asset: 'Altın & Emtia Sepeti', percent: 25, color: '#F59E0B', description: 'Dengeleyici güvenli liman' },
-          { asset: 'Eurobond / Yabancı Para Tahvili', percent: 15, color: '#38BDF8', description: 'Döviz bazlı kupon nakdi' },
-          { asset: 'Likit Fırsat Nakdi (PPF)', percent: 15, color: '#10B981', description: 'Düşüşlerde alım likiditesi' }
+          { asset: 'BIST & Yabancı Teknoloji Fonları (NASDAQ/AI)', percent: 45, color: '#b2accb', description: 'Yüksek büyüme potansiyeli' },
+          { asset: 'Altın & Emtia Sepeti', percent: 25, color: '#bbb6d2', description: 'Dengeleyici güvenli liman' },
+          { asset: 'Eurobond / Yabancı Para Tahvili', percent: 15, color: '#bab5d2', description: 'Döviz bazlı kupon nakdi' },
+          { asset: 'Likit Fırsat Nakdi (PPF)', percent: 15, color: '#b7b1cf', description: 'Düşüşlerde alım likiditesi' }
         ]
       };
     }
@@ -102,10 +102,10 @@ export class InvestmentEngine {
     return {
       strategyName: 'Dengeli & Çeşitlendirilmiş Servet Sepeti',
       allocations: [
-        { asset: 'Altın / Kıymetli Madenler', percent: 35, color: '#F59E0B', description: 'Jeopolitik ve enflasyon güvencesi' },
-        { asset: 'Hisse Senedi & Endeks Fonları', percent: 35, color: '#38BDF8', description: 'BIST 100 ve S&P 500 bileşik büyüme' },
-        { asset: 'Para Piyasası Fonu (PPF)', percent: 20, color: '#10B981', description: 'Günlük faiz ve likit fırsat parası' },
-        { asset: 'Eurobond / Yabancı Varlıklar', percent: 10, color: '#8B5CF6', description: 'Döviz cinsi koruma' }
+        { asset: 'Altın / Kıymetli Madenler', percent: 35, color: '#bbb6d2', description: 'Jeopolitik ve enflasyon güvencesi' },
+        { asset: 'Hisse Senedi & Endeks Fonları', percent: 35, color: '#bab5d2', description: 'BIST 100 ve S&P 500 bileşik büyüme' },
+        { asset: 'Para Piyasası Fonu (PPF)', percent: 20, color: '#b7b1cf', description: 'Günlük faiz ve likit fırsat parası' },
+        { asset: 'Eurobond / Yabancı Varlıklar', percent: 10, color: '#b2accb', description: 'Döviz cinsi koruma' }
       ]
     };
   }

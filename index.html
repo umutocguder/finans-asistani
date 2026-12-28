@@ -4,15 +4,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>11Hopem Finansör | Kişisel Finans, Akıllı Borç Kapatma ve Yatırım Asistanı</title>
+  <title>11Payoffs | Kişisel Finans, Akıllı Borç Kapatma ve Yatırım Asistanı</title>
   <meta name="description" content="Kişisel finans yönetimi, akıllı borç kapatma stratejileri (Çığ ve Kartopu), kredi çekme zamanlama analizörü ve varlık dağılım simülatörü." />
   <meta name="author" content="11Hopem" />
   <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <meta property="og:title" content="11Hopem Finansör | Kişisel Finans & Borç Yönetim Asistanı" />
+  <meta property="og:title" content="11Payoffs | Kişisel Finans & Borç Yönetim Asistanı" />
   <meta property="og:description" content="Ne zaman kredi çekmeli, borçları nasıl kapatmalı ve nasıl yatırım yapmalı? 11Hopem akıllı finans danışmanı." />
-  <meta property="og:image" content="/assets/og-image.png" />
+  <meta property="og:image" content="https://finans.11hopem.com/assets/og-image.png" />
   <meta property="og:type" content="website" />
 
   <!-- Schema.org JSON-LD -->
@@ -20,7 +20,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "11Hopem Finansör",
+    "name": "11Payoffs",
     "url": "https://finans.11hopem.com",
     "description": "Kişisel finans yönetimi, akıllı borç kapatma stratejileri (Çığ ve Kartopu), kredi çekme zamanlama analizörü ve varlık dağılım simülatörü.",
     "applicationCategory": "FinanceApplication",
@@ -43,27 +43,27 @@
         extend: {
           colors: {
             brand: {
-              50: '#ECFDF5',
-              100: '#D1FAE5',
-              500: '#10B981',
-              600: '#059669',
-              700: '#047857',
+              50: '#f8f8fb',
+              100: '#efedf6',
+              500: '#b7b1cf',
+              600: '#b1abcb',
+              700: '#aca6c7',
             },
             gold: {
-              400: '#FBBF24',
-              500: '#F59E0B',
-              600: '#D97706',
+              400: '#bfbad5',
+              500: '#bbb6d2',
+              600: '#b5afce',
             },
             cyan: {
-              400: '#38BDF8',
-              500: '#06B6D4',
+              400: '#bab5d2',
+              500: '#b8b2d0',
             },
             dark: {
-              950: '#04070F',
-              900: '#060B16',
-              850: '#0A1224',
-              800: '#0E1A33',
-              700: '#16284D',
+              950: '#2c2347',
+              900: '#2f254a',
+              850: '#33294f',
+              800: '#372d54',
+              700: '#3e345c',
             }
           }
         }
@@ -73,23 +73,23 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #060B16;
-      color: #F8FAFC;
+      font-family: Archivo, sans-serif;
+      background-color: #2f254a;
+      color: #faf9fc;
     }
-    .mono { font-family: 'JetBrains Mono', monospace; }
+    .mono { font-family: ui-monospace, Menlo, monospace; }
     .glass {
-      background: rgba(10, 18, 36, 0.75);
+      background: rgba(51, 41, 79, 0.75);
       backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .glass-card {
-      background: rgba(14, 26, 51, 0.85);
-      border: 1px solid rgba(16, 185, 129, 0.15);
+      background: rgba(55, 45, 84, 0.85);
+      border: 1px solid rgba(183, 177, 207, 0.15);
       box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
     }
     .gradient-text-emerald {
-      background: linear-gradient(135deg, #34D399 0%, #06B6D4 50%, #FBBF24 100%);
+      background: linear-gradient(135deg, #bbb6d2 0%, #b8b2d0 50%, #bfbad5 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -101,20 +101,20 @@
   <link rel="canonical" href="https://finans.11hopem.com/">
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="11Hopem Finansör | Kişisel Finans, Akıllı Borç Kapatma ve Yatırım Asistanı">
+  <meta name="twitter:title" content="11Payoffs | Kişisel Finans, Akıllı Borç Kapatma ve Yatırım Asistanı">
   <meta name="twitter:description" content="Kişisel finans yönetimi, akıllı borç kapatma stratejileri (Çığ ve Kartopu), kredi çekme zamanlama analizörü ve varlık dağılım simülatörü.">
   <meta name="twitter:image" content="https://finans.11hopem.com/assets/og-image.png">
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-white">
+<body class="min-h-screen flex flex-col antialiased selection:bg-brand-500 selection:text-dark-900">
 
   <!-- Header -->
   <header class="border-b border-white/10 bg-dark-900/90 sticky top-0 z-40 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <img src="/assets/logo.svg" alt="11Hopem Finansör Logo" class="w-10 h-10 drop-shadow-[0_0_10px_rgba(16,185,129,0.3)]" />
+        <img src="/assets/logo.svg" alt="11Payoffs Logo" class="w-10 h-10" />
         <div>
           <span class="font-bold text-lg tracking-tight flex items-center gap-2">
-            11Hopem <span class="text-xs px-2.5 py-0.5 rounded-full bg-brand-500/20 text-brand-400 border border-brand-500/30">Finansör</span>
+            11Payoffs
           </span>
           <p class="text-[11px] text-slate-400">Akıllı Borç Kapatma & Finansal Strateji Masası</p>
         </div>
@@ -128,7 +128,7 @@
         <button onclick="exportBackupData()" class="hidden sm:flex px-3 py-1.5 rounded-lg border border-white/15 hover:border-brand-500/40 text-xs text-slate-300 hover:text-white transition items-center gap-1.5">
           <i data-lucide="download" class="w-3.5 h-3.5 text-brand-400"></i> Dışa Aktar
         </button>
-        <a href="https://11hopem.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-brand-600 to-cyan-500 hover:opacity-95 text-xs font-semibold text-white shadow-md shadow-brand-500/20 transition">
+        <a href="https://11hopem.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-brand-600 to-cyan-500 hover:opacity-95 text-xs font-semibold text-dark-900 shadow-md shadow-brand-500/20 transition">
           11Hopem <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
         </a>
       </div>
@@ -181,12 +181,12 @@
   </section>
 
   <!-- Main Navigation Tabs -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow">
+  <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow">
     
     <!-- Tab Controls -->
     <div class="flex items-center gap-2 border-b border-white/10 pb-4 mb-8 overflow-x-auto">
-      <button onclick="switchTab('tab-advisor')" id="btn-tab-advisor" class="tab-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-brand-600 text-white shadow-sm shadow-brand-500/25 flex items-center gap-2 whitespace-nowrap">
-        <i data-lucide="bot" class="w-4 h-4"></i> Finansör AI Masası
+      <button onclick="switchTab('tab-advisor')" id="btn-tab-advisor" class="tab-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-brand-600 text-dark-900 shadow-sm shadow-brand-500/25 flex items-center gap-2 whitespace-nowrap">
+        <i data-lucide="bot" class="w-4 h-4"></i> 11Payoffs AI Masası
       </button>
       <button onclick="switchTab('tab-debts')" id="btn-tab-debts" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass transition flex items-center gap-2 whitespace-nowrap">
         <i data-lucide="credit-card" class="w-4 h-4"></i> Borç & Gelir Kütüğü
@@ -230,11 +230,11 @@
           <input 
             type="text" 
             id="advisorInput" 
-            placeholder="Finansörüne sor: Örneğin 'Bu ay borç kapatma kredisi çekmeli miyim?'..." 
+            placeholder="11Payoffs'a sor: Örneğin 'Bu ay borç kapatma kredisi çekmeli miyim?'..." 
             class="flex-grow px-4 py-2.5 bg-dark-900 border border-white/10 rounded-xl text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 transition"
             onkeydown="if(event.key === 'Enter') submitAdvisorQuestion()"
           />
-          <button onclick="submitAdvisorQuestion()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs sm:text-sm font-semibold text-white transition flex items-center gap-2">
+          <button onclick="submitAdvisorQuestion()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs sm:text-sm font-semibold text-dark-900 transition flex items-center gap-2">
             Analiz Et <i data-lucide="send" class="w-3.5 h-3.5"></i>
           </button>
         </div>
@@ -248,7 +248,7 @@
               <i data-lucide="brain-circuit" class="w-5 h-5"></i>
             </div>
             <div>
-              <h4 id="advisorTitle" class="font-bold text-white text-base">Finansör Teşhis Raporu & Stratejik Yol Haritası</h4>
+              <h4 id="advisorTitle" class="font-bold text-white text-base">11Payoffs Teşhis Raporu & Stratejik Yol Haritası</h4>
               <p class="text-xs text-slate-400">Matematiksel Faiz & Nakit Akışı Modeli Analizi</p>
             </div>
           </div>
@@ -305,7 +305,7 @@
             </h3>
             <p class="text-xs text-slate-400">Kredi kartı, KMH, tüketici kredisi ve şahsi borçlarınızı listeleyin.</p>
           </div>
-          <button onclick="openAddDebtModal()" class="px-3.5 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs font-semibold text-white transition flex items-center gap-1.5">
+          <button onclick="openAddDebtModal()" class="px-3.5 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs font-semibold text-dark-900 transition flex items-center gap-1.5">
             <i data-lucide="plus" class="w-3.5 h-3.5"></i> Yeni Borç Ekle
           </button>
         </div>
@@ -568,7 +568,7 @@
 
       <div class="mt-6 flex justify-end gap-2">
         <button onclick="closeAddDebtModal()" class="px-4 py-2 rounded-xl border border-white/10 text-xs text-slate-300 hover:text-white">İptal</button>
-        <button onclick="saveNewDebt()" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs font-semibold text-white">Kaydet</button>
+        <button onclick="saveNewDebt()" class="px-5 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-xs font-semibold text-dark-900">Kaydet</button>
       </div>
     </div>
   </div>
@@ -579,7 +579,7 @@
       <div>
         Created by <a href="https://11hopem.com" target="_blank" rel="noopener noreferrer" class="text-white hover:text-brand-400 font-semibold transition"><img data-signature src="assets/11hopem-on-dark.svg" alt="11Hopem" width="116" height="24" style="display:inline-block;vertical-align:middle;margin:0 .35em"></a> All rights reserved.
       </div>
-      <div class="text-[11px] text-slate-500">
+      <div class="text-[11px] text-slate-400">
         Bu platform bütçe simülasyon ve finansal matematik aracıdır. SPK yatırım danışmanlığı içermez.
       </div>
     </div>
@@ -866,7 +866,7 @@
       document.querySelectorAll('.tab-btn').forEach(btn => {
         btn.className = "tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-400 hover:text-white glass transition flex items-center gap-2 whitespace-nowrap";
       });
-      document.getElementById(`btn-${tabId}`).className = "tab-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-brand-600 text-white shadow-sm shadow-brand-500/25 flex items-center gap-2 whitespace-nowrap";
+      document.getElementById(`btn-${tabId}`).className = "tab-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition bg-brand-600 text-dark-900 shadow-sm shadow-brand-500/25 flex items-center gap-2 whitespace-nowrap";
     };
 
     function formatMoney(amount) {

@@ -176,7 +176,7 @@ export class FinanceAdvisorEngine {
     // Default: General health and next action
     return {
       topic: 'GENERAL_ADVICE',
-      title: '11Hopem Finansör: Finansal Durum Değerlendirmesi',
+      title: '11Payoffs: Finansal Durum Değerlendirmesi',
       advice: `Aylık serbest nakdiniz ${summary.freeCashflow} ₺. Borç/gelir oranınız %${summary.dtiPercent} (${summary.dtiLabel}). Önceliğiniz yüksek faizli borçları eritmek ve 3 aylık acil durum fonu oluşturmaktır.`,
       actionPlan: report.actionPlan
     };
