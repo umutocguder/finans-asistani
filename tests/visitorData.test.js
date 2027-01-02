@@ -37,8 +37,9 @@ test('only scripts from this site may run', () => {
   assert.doesNotMatch(readFileSync('index.html', 'utf8'), /<script(?![^>]*(?:src="\/|ld\+json))|\son\w+=/);
 });
 
-test('removed database files redirect home even while an old copy is cached', () => {
+test('removed files redirect home even while an old copy is cached', () => {
   const rules = readFileSync('_redirects', 'utf8').split('\n');
   assert.ok(rules.includes('/supabase/* / 301'));
   assert.ok(rules.includes('/src/services/supabaseService.js / 301'));
+  assert.ok(rules.includes('/src/engines/* / 301'));
 });

@@ -10,3 +10,5 @@
 /public/* / 301
 /supabase/* / 301
 /src/services/supabaseService.js / 301
+/src/engines/* / 301
+/assets/favicon.ico /favicon.ico 301
