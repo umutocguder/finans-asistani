@@ -1,0 +1,25 @@
+/* Created by 11Hopem */
+/* The staircase: what is left of the debt, month by month. */
+.demo .answer { font-size: clamp(1.625rem, 2.6vw, 2.25rem); line-height: 1.1; }
+.demo .answer + p { margin-top: 6px; color: var(--soft); }
+.demo .choices { margin-top: 18px; }
+#chart { margin-top: 22px; }
+.stairs { display: flex; align-items: flex-end; gap: 2px; height: clamp(150px, 15vw, 210px); border-bottom: 1px solid var(--rule); touch-action: pan-y; }
+.stairs i { flex: 1 1 0; min-width: 1px; background: var(--silver); transition: height .4s var(--ease); }
+.stairs .on { background: var(--night); }
+.demo input[type=range] { height: 40px; }
+.readout { min-height: 3em; font-weight: 600; line-height: 1.5; }
+
+.list-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; margin-bottom: 14px; }
+.list-head span { font-weight: 600; color: var(--soft); }
+.amount { font-variant-numeric: tabular-nums; }
+.notice .link { padding: 0; color: inherit; text-align: left; text-decoration-color: currentColor; }
+.result { font-size: 1.3125rem; font-weight: 700; line-height: 1.35; letter-spacing: -.015em; }
+.ladder { display: grid; gap: 18px; margin-top: 18px; }
+.ladder div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; }
+.ladder i { display: block; height: 14px; margin-top: 8px; background: var(--deep); transition: width .4s var(--ease); }
+#plan .list, #offer .offer .figures { margin-top: 14px; }
+#offer .offer { background: #fff; }
+#plan .list > li, #plan details, #plan td { border-color: var(--silver); }
+
+@media (prefers-reduced-motion: reduce) { .stairs i, .ladder i { transition: none; } }

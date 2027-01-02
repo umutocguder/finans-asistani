@@ -11,7 +11,7 @@ on:
     branches: [ master, main ]
 
 jobs:
-  test-and-build:
+  test:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -25,7 +25,3 @@ jobs:
       - name: Run Automated Unit Tests
         run: |
           npm test
-
-      - name: Build Production Assets
-        run: |
-          npm run build

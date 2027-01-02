@@ -1,24 +1,20 @@
 {
   "name": "finans-asistani",
   "version": "1.0.0",
-  "description": "11Hopem Personal Finance Advisor, Debt Payoff Engine & Investment Strategy Studio",
+  "description": "11Payoffs: when does your debt end, in which order, and is that loan offer cheaper",
   "type": "module",
-  "main": "src/engines/financeAdvisorEngine.js",
+  "main": "src/payoff.js",
   "author": "11Hopem",
-  "license": "11Hopem-Proprietary",
+  "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "build": "node scripts/build.js",
-    "start": "npx serve public -p 3000",
-    "backup": "node scripts/runBackup.js"
+    "start": "npx serve . -p 3000"
   },
   "keywords": [
-    "personal-finance",
     "debt-payoff",
     "avalanche-method",
     "snowball-method",
-    "credit-advisor",
-    "investment-allocation",
     "11hopem"
   ]
 }

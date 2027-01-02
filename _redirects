@@ -2,8 +2,11 @@
 /.gitignore / 301
 /README.md / 301
 /package.json / 301
+/wrangler.json / 301
 /tests/* / 301
 /.github/* / 301
+# Removed files that the edge cache may still hold
 /scripts/* / 301
+/public/* / 301
 /supabase/* / 301
 /src/services/supabaseService.js / 301
